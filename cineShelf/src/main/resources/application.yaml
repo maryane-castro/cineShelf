@@ -3,9 +3,9 @@ spring:
     name: cineShelf
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/cineshelf
-    username: postgres
-    password: postgres
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: sa
+    password: sa
     driver-class-name: org.postgresql.Driver
 
   jpa:
